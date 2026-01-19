@@ -15,4 +15,8 @@ dependencies = [
     "psycopg2>=2.9.11",
     "pyjwt>=2.10.1",
     "sqlalchemy>=2.0.45",
+    "toon-format",
 ]
+
+[tool.uv.sources]
+toon-format = { git = "https://github.com/toon-format/toon-python.git" }

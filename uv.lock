@@ -1433,6 +1433,11 @@ wheels = [
 ]
 
 [[package]]
+name = "toon-format"
+version = "0.9.0b1"
+source = { git = "https://github.com/toon-format/toon-python.git#6b26984a01279defdcf40ab9d09bc418fe8133ac" }
+
+[[package]]
 name = "tqdm"
 version = "4.67.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1526,6 +1531,7 @@ dependencies = [
     { name = "psycopg2" },
     { name = "pyjwt" },
     { name = "sqlalchemy" },
+    { name = "toon-format" },
 ]
 
 [package.metadata]
@@ -1540,6 +1546,7 @@ requires-dist = [
     { name = "psycopg2", specifier = ">=2.9.11" },
     { name = "pyjwt", specifier = ">=2.10.1" },
     { name = "sqlalchemy", specifier = ">=2.0.45" },
+    { name = "toon-format", git = "https://github.com/toon-format/toon-python.git" },
 ]
 
 [[package]]
