@@ -1,0 +1,11 @@
+API_KEY: wefnwejfopwedomwpecnqocpenfwelkwsdiqwefefq_$2w4rd2w3qeda
+db:
+  password: ConceptVines@35$
+  host: w3r23r23
+  user: cvadmin
+  port: 5432
+
+system_prompt: >
+  this is for testing
+  bye
+next: None
